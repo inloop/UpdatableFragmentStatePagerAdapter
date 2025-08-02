@@ -3,7 +3,7 @@ UpdatableFragmentStatePagerAdapter
 
 This is an improved version of the original [FragmentStatePagerAdapter](https://developer.android.com/reference/android/support/v4/app/FragmentStatePagerAdapter.html) with important changes that add support for changing the order and count of items.
 
-Two major problems exist in the FragmentStatePagerAdapter which make it impossible to use with ```notifyDataSetChanged()```, these are desribed as part of our article [Adventures with FragmentStatePagerAdapter](Adventures with FragmentStatePagerAdapter):
+Two major problems exist in the FragmentStatePagerAdapter which make it impossible to use with ```notifyDataSetChanged()```, these are described as part of our article [Adventures with FragmentStatePagerAdapter](Adventures with FragmentStatePagerAdapter):
 
 - State bundles are assigned to wrong Fragments after the dataset order has changed
 http://speakman.net.nz/blog/2014/02/20/a-bug-in-and-a-fix-for-the-way-fragmentstatepageradapter-handles-fragment-restoration/
@@ -15,7 +15,7 @@ You can build and look at the [sample implementation](sample/src/main/java/eu/in
 How to use
 --------
 
-The implemenation is the same as with the original FragmentStatePagerAdapter. 
+The implementation is the same as with the original FragmentStatePagerAdapter. 
 You need to override two methods in order to support dataset changes:
 
 ```java
